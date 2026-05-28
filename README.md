@@ -1,1 +1,1 @@
-Coucou
+Coucou, voulez-vous une super recette de pancakes ?
